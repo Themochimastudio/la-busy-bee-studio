@@ -1,0 +1,1185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>La Busy Bee Studio | Mosaic Art Workshops &amp; Custom Murals in Newark, NJ</title>
+  <meta name="description" content="La Busy Bee Studio in Downtown Newark, NJ (800 Broad St). Hands-on mosaic art, mixed-media collage, and painting workshops, private group sessions, and custom mosaic murals by Patricia Reynolds.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "La Busy Bee Studio",
+    "description": "Independent creative studio in Downtown Newark offering hands-on mosaic art, mixed-media collage, and painting workshops, arts education, and custom mosaic murals.",
+    "founder": {
+      "@type": "Person",
+      "name": "Patricia Reynolds",
+      "jobTitle": "Visual Artist, Mosaic Muralist & Artist Educator"
+    },
+    "email": "labusybee.info@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "800 Broad St",
+      "addressLocality": "Newark",
+      "addressRegion": "NJ",
+      "postalCode": "07102",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://www.instagram.com/labusybee"
+    ],
+    "areaServed": {
+      "@type": "City",
+      "name": "Newark, NJ"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --cream: #FAF6F0;
+      --warm-paper: #F2EAE0;
+      --surface: #FFFFFF;
+      --ink: #231B16;
+      --muted: #5F534A;
+      --terracotta: #B85333;
+      --terracotta-dark: #963F24;
+      --honey: #C98E2B;
+      --honey-soft: #FBF1DC;
+      --cobalt: #1D4E78;
+      --teal: #1F5E5B;
+      --border: #E5D9CA;
+      --radius: 14px;
+      --shadow: 0 12px 32px rgba(35, 27, 22, 0.08);
+      --shadow-sm: 0 4px 14px rgba(35, 27, 22, 0.06);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    /* Subtle preview banner */
+    .preview-bar {
+      background: var(--ink);
+      color: #F6EFE6;
+      font-size: 0.82rem;
+      padding: 0.55rem 1rem;
+      text-align: center;
+      letter-spacing: 0.01em;
+    }
+    .preview-bar strong { color: #F2C879; font-weight: 600; }
+    .preview-bar a {
+      color: #F2C879;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      margin-left: 0.5rem;
+    }
+
+    /* Artisanal mosaic accent strip */
+    .tile-strip {
+      height: 6px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--terracotta) 0 36px,
+        var(--cream) 36px 39px,
+        var(--cobalt) 39px 75px,
+        var(--cream) 75px 78px,
+        var(--honey) 78px 114px,
+        var(--cream) 114px 117px,
+        var(--teal) 117px 153px,
+        var(--cream) 153px 156px
+      );
+    }
+
+    .container {
+      width: min(1140px, 92vw);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 246, 240, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.95rem 0;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 2.5px;
+      padding: 3px;
+      background: var(--cream);
+      border: 1.5px solid var(--border);
+      flex-shrink: 0;
+    }
+    .brand-mark span { border-radius: 2px; }
+    .brand-mark span:nth-child(1) { background: var(--terracotta); }
+    .brand-mark span:nth-child(2) { background: var(--cobalt); }
+    .brand-mark span:nth-child(3) { background: var(--honey); }
+    .brand-mark span:nth-child(4) { background: var(--teal); }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+    .brand-name {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .brand-sub {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    nav a {
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.18s ease;
+    }
+    nav a:hover { color: var(--terracotta); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.78rem 1.35rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.93rem;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+      font-family: inherit;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--terracotta);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { background: var(--terracotta-dark); color: #FFFFFF; }
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+    .btn-secondary:hover { background: var(--ink); color: #FFFFFF; }
+    .btn-cobalt {
+      background: var(--cobalt);
+      color: #FFFFFF;
+    }
+    .btn-cobalt:hover { background: #153A5A; color: #FFFFFF; }
+    .btn-sm { padding: 0.56rem 1.05rem; font-size: 0.86rem; }
+
+    /* Hero */
+    .hero {
+      padding: 3.4rem 0 4rem;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--teal);
+      background: rgba(31, 94, 91, 0.09);
+      padding: 0.38rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 1.1rem;
+    }
+    h1, h2, h3 {
+      font-family: "Fraunces", Georgia, serif;
+      line-height: 1.15;
+      margin: 0;
+      letter-spacing: -0.015em;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 4.4vw, 3.4rem);
+      font-weight: 600;
+      margin-bottom: 1.15rem;
+    }
+    h1 em {
+      font-style: italic;
+      color: var(--terracotta);
+    }
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin: 0 0 1.75rem;
+      max-width: 52ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 1.8rem;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--honey);
+      display: inline-block;
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+    .hero-frame {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 6px solid #FFFFFF;
+      background: var(--warm-paper);
+    }
+    .hero-frame img {
+      width: 100%;
+      aspect-ratio: 16 / 11;
+      object-fit: cover;
+    }
+    .hero-badge {
+      position: absolute;
+      bottom: -16px;
+      left: 20px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.75rem 1rem;
+      box-shadow: var(--shadow-sm);
+      font-size: 0.83rem;
+      line-height: 1.35;
+    }
+    .hero-badge strong {
+      display: block;
+      color: var(--cobalt);
+      font-size: 0.88rem;
+    }
+
+    /* Sections */
+    section { padding: 4.2rem 0; }
+    .section-alt { background: var(--warm-paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.2rem;
+      margin-bottom: 2.2rem;
+    }
+    .section-head h2 {
+      font-size: clamp(1.75rem, 3vw, 2.4rem);
+      font-weight: 600;
+      margin-top: 0.45rem;
+    }
+    .section-kicker {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      color: var(--terracotta);
+    }
+    .section-intro {
+      max-width: 56ch;
+      color: var(--muted);
+      margin: 0.55rem 0 0;
+      font-size: 0.98rem;
+    }
+
+    /* Sample schedule notice */
+    .sample-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      background: var(--honey-soft);
+      border: 1px solid #E9CF98;
+      border-left: 4px solid var(--honey);
+      border-radius: 10px;
+      padding: 0.85rem 1.1rem;
+      margin-bottom: 1.8rem;
+      font-size: 0.9rem;
+      color: #4A3714;
+    }
+    .sample-note strong { color: #2E210B; }
+
+    /* Workshop cards */
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.1rem;
+    }
+    .card-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.7rem;
+    }
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(29, 78, 120, 0.1);
+      color: var(--cobalt);
+    }
+    .tag-teal { background: rgba(31, 94, 91, 0.11); color: var(--teal); }
+    .tag-terra { background: rgba(184, 83, 51, 0.12); color: var(--terracotta); }
+    .price-pill {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .price-pill small {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .card h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.55rem;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+    .card-details {
+      list-style: none;
+      margin: 0.95rem 0 0;
+      padding: 0.9rem 0 0;
+      border-top: 1px dashed var(--border);
+      display: grid;
+      gap: 0.35rem;
+      font-size: 0.86rem;
+      color: var(--ink);
+    }
+    .card-details li strong { color: var(--muted); font-weight: 600; }
+
+    /* Split Offerings (Private Groups & Custom Commissions) */
+    .cards-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.75rem;
+    }
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+    .feature-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+    .feature-body {
+      padding: 1.65rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 1.1rem;
+    }
+    .feature-body h3 { font-size: 1.4rem; margin: 0.45rem 0 0.6rem; }
+    .feature-body p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .feature-list {
+      margin: 0.9rem 0 0;
+      padding-left: 1.1rem;
+      color: var(--ink);
+      font-size: 0.9rem;
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.35rem;
+    }
+    .gallery-item {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .gallery-item img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .gallery-item:hover img { transform: scale(1.025); }
+    .gallery-item figcaption {
+      padding: 0.95rem 1.15rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .gallery-item figcaption strong { color: var(--ink); font-weight: 600; }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2.8rem;
+      align-items: center;
+    }
+    .about-quote {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--terracotta);
+      border-radius: 14px;
+      padding: 1.5rem 1.6rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .about-quote p {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.15rem;
+      margin: 0 0 0.85rem;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .about-quote footer {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Visit / Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 2.2rem;
+      align-items: start;
+    }
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.8rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .info-list {
+      list-style: none;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      display: grid;
+      gap: 1.05rem;
+    }
+    .info-list li {
+      padding-bottom: 0.95rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .info-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .info-label {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+      color: var(--terracotta);
+      margin-bottom: 0.2rem;
+    }
+    .info-value {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .info-value:hover { color: var(--terracotta); text-decoration: underline; }
+    .info-sub {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+
+    /* Form */
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.8rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.95rem;
+      margin-top: 1.15rem;
+    }
+    .field { display: flex; flex-direction: column; gap: 0.35rem; }
+    .field-full { grid-column: 1 / -1; }
+    label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    input, select, textarea {
+      width: 100%;
+      font: inherit;
+      font-size: 0.94rem;
+      padding: 0.68rem 0.85rem;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      background: var(--cream);
+      color: var(--ink);
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--cobalt);
+      background: #FFFFFF;
+    }
+    textarea { min-height: 96px; resize: vertical; }
+    .form-status {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.95rem 1.05rem;
+      border-radius: 10px;
+      background: rgba(31, 94, 91, 0.1);
+      border: 1px solid rgba(31, 94, 91, 0.3);
+      color: #143D3B;
+      font-size: 0.9rem;
+    }
+    .form-status.show { display: block; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(35, 27, 22, 0.58);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border-radius: 18px;
+      width: min(520px, 100%);
+      max-height: 92vh;
+      overflow-y: auto;
+      padding: 1.75rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--cream);
+      color: var(--ink);
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+    .modal-close:hover { background: var(--warm-paper); }
+
+    /* Footer */
+    footer.site-footer {
+      background: var(--ink);
+      color: #E7DDD1;
+      padding: 2.6rem 0;
+      font-size: 0.88rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.2rem;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+    .footer-links a { color: #F2C879; text-decoration: none; }
+    .footer-links a:hover { text-decoration: underline; }
+    .footer-note {
+      margin-top: 1.4rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 0.8rem;
+      color: #BEB2A5;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .cards-3, .cards-2, .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero { padding: 2.2rem 0 3rem; }
+      .hero-badge { position: static; margin-top: 0.85rem; }
+      nav a.hide-sm { display: none; }
+    }
+    @media (max-width: 640px) {
+      .gallery-grid, .form-grid { grid-template-columns: 1fr; }
+      section { padding: 3rem 0; }
+      .nav-wrap { padding: 0.75rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    <strong>Sample Website Preview</strong> for La Busy Bee Studio &mdash; Prepared by The Mochima Studio
+    <a href="#contact">See how direct booking works</a>
+  </div>
+  <div class="tile-strip" aria-hidden="true"></div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">La Busy Bee Studio</span>
+          <span class="brand-sub">Newark, NJ &bull; Mosaic &amp; Mixed Media</span>
+        </span>
+      </a>
+      <nav aria-label="Primary">
+        <a class="hide-sm" href="#workshops">Workshops</a>
+        <a class="hide-sm" href="#commissions">Private &amp; Custom</a>
+        <a class="hide-sm" href="#gallery">Gallery</a>
+        <a class="hide-sm" href="#about">Studio</a>
+        <button class="btn btn-primary btn-sm" type="button" data-open-modal="Workshop Spot Reservation">Reserve a Spot</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Downtown Newark Creative Studio</span>
+          <h1>Hands-on <em>mosaic art</em> workshops &amp; custom murals in Newark.</h1>
+          <p class="hero-lead">
+            Led by visual artist, mosaic muralist, and educator Patricia Reynolds, La Busy Bee Studio is a warm, inclusive space at 800 Broad St where community, arts education, and creative expression come together.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#workshops">Explore Workshops &amp; Pricing</a>
+            <button class="btn btn-secondary" type="button" data-open-modal="Custom Mosaic Commission">Request a Custom Piece</button>
+          </div>
+          <div class="hero-meta">
+            <span><i class="dot" aria-hidden="true"></i> 800 Broad St, Newark, NJ 07102</span>
+            <span><i class="dot" aria-hidden="true"></i> Mosaic Art &bull; Collage &bull; Painting</span>
+            <span><i class="dot" aria-hidden="true"></i> All Ages &amp; Skill Levels</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="images/hero-studio.jpg" alt="Sunlit mosaic art studio table with hand-cut ceramic and glass tiles in cobalt blue, terracotta, honey gold, and teal" width="1280" height="720">
+          </div>
+          <div class="hero-badge">
+            <strong>Patricia Reynolds &mdash; La Busy Bee Studio</strong>
+            Visual Artist, Mosaic Muralist &amp; Artist Educator
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKSHOPS & DIRECT BOOKING -->
+    <section id="workshops" class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Direct Booking &amp; Clear Pricing</span>
+            <h2>Upcoming Studio Workshops</h2>
+            <p class="section-intro">
+              No guesswork or back-and-forth DMs. Visitors see what you teach, what is included, and reserve a seat in seconds.
+            </p>
+          </div>
+          <button class="btn btn-cobalt" type="button" data-open-modal="Workshop Spot Reservation">Reserve Any Session</button>
+        </div>
+
+        <div class="sample-note" role="note">
+          <div>
+            <strong>Sample workshop schedule:</strong> Dates, times, and prices below are illustrative placeholders so you can see how your booking page works &mdash; we'll plug in your exact schedule, pricing, and payment link before launch.
+          </div>
+        </div>
+
+        <div class="cards-3">
+          <article class="card">
+            <div>
+              <div class="card-top-row">
+                <span class="tag">Adults &amp; Beginners</span>
+                <span class="price-pill">$65 <small>sample</small></span>
+              </div>
+              <h3>Hand-Cut Mosaic Wall Plaque</h3>
+              <p>Learn tile design, color composition, and grouting basics while creating a finished ceramic and glass mosaic piece to take home.</p>
+              <ul class="card-details">
+                <li><strong>Sample Day:</strong> Saturday, 2:00 &ndash; 4:30 PM</li>
+                <li><strong>Includes:</strong> Wood base, ceramic &amp; glass tiles, tools, grout</li>
+                <li><strong>Location:</strong> 800 Broad St, Downtown Newark</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" type="button" data-open-modal="Hand-Cut Mosaic Wall Plaque (Sample Saturday Session)">Reserve a Spot</button>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top-row">
+                <span class="tag tag-teal">Families &amp; Kids 3+</span>
+                <span class="price-pill">$40 <small>sample</small></span>
+              </div>
+              <h3>Family &amp; Kids Mosaic Craft</h3>
+              <p>A playful, hands-on mosaic session designed for young makers and parents using colorful, kid-safe beads, tiles, and wooden shapes.</p>
+              <ul class="card-details">
+                <li><strong>Sample Day:</strong> Sunday, 11:00 AM &ndash; 1:00 PM</li>
+                <li><strong>Includes:</strong> All kid-friendly craft materials &amp; guided instruction</li>
+                <li><strong>Location:</strong> 800 Broad St, Downtown Newark</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" type="button" data-open-modal="Family &amp; Kids Mosaic Craft (Sample Sunday Session)">Reserve a Spot</button>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top-row">
+                <span class="tag tag-terra">Mixed Media</span>
+                <span class="price-pill">$55 <small>sample</small></span>
+              </div>
+              <h3>Mixed-Media Collage &amp; Painting</h3>
+              <p>Explore texture, layered storytelling, and expressive color in a relaxed evening studio workshop open to all experience levels.</p>
+              <ul class="card-details">
+                <li><strong>Sample Day:</strong> Friday, 6:30 &ndash; 8:30 PM</li>
+                <li><strong>Includes:</strong> Canvas or panel, paints, papers &amp; collage supplies</li>
+                <li><strong>Location:</strong> 800 Broad St, Downtown Newark</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" type="button" data-open-modal="Mixed-Media Collage &amp; Painting (Sample Friday Session)">Reserve a Spot</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVATE GROUPS & CUSTOM COMMISSIONS -->
+    <section id="commissions">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Groups &amp; Custom Art</span>
+            <h2>Private Sessions &amp; Custom Mosaic Commissions</h2>
+            <p class="section-intro">
+              Give event planners, schools, and art collectors a clear, direct way to inquire without digging through social media messages.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-2">
+          <article class="feature-card">
+            <img src="images/workshop-group.jpg" alt="Small group of adults collaborating on mosaic art around a sunlit wooden studio table" width="1152" height="864" loading="lazy">
+            <div class="feature-body">
+              <div>
+                <span class="tag tag-teal">Group Experiences</span>
+                <h3>Private Workshops &amp; Community Events</h3>
+                <p>Host a memorable creative gathering in Downtown Newark or bring La Busy Bee Studio's hands-on art programming to your school, nonprofit, or festival.</p>
+                <ul class="feature-list">
+                  <li>Birthday celebrations, friends' nights &amp; team outings</li>
+                  <li>Youth &amp; family arts education workshops</li>
+                  <li>Community pop-ups &amp; cultural festivals across Newark</li>
+                </ul>
+              </div>
+              <div>
+                <button class="btn btn-primary" type="button" data-open-modal="Private Group / Party Workshop">Book a Private Session</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <img src="images/custom-mural.jpg" alt="Overhead view of a custom botanical ceramic and glass mosaic mural in progress on a studio worktable" width="1152" height="864" loading="lazy">
+            <div class="feature-body">
+              <div>
+                <span class="tag tag-terra">Bespoke Artwork</span>
+                <h3>Custom Mosaic Pieces &amp; Murals</h3>
+                <p>Commission original mosaic art crafted by hand &mdash; from heirloom mirrors and wall pieces for your home to community-centered public murals.</p>
+                <ul class="feature-list">
+                  <li>Custom mosaic mirrors, plaques &amp; statement wall art</li>
+                  <li>Site-specific mosaic murals for businesses &amp; public spaces</li>
+                  <li>Direct design consultation with Patricia Reynolds</li>
+                </ul>
+              </div>
+              <div>
+                <button class="btn btn-cobalt" type="button" data-open-modal="Custom Mosaic Piece or Mural Commission">Request a Custom Piece</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEDICATED MOSAIC GALLERY -->
+    <section id="gallery" class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Dedicated Studio Showcase</span>
+            <h2>Inside the Studio &amp; Mosaic Work</h2>
+            <p class="section-intro">
+              A focused, distraction-free gallery where visitors immediately see your craft, workshops, and finished pieces &mdash; ready to swap in your own studio photography anytime.
+            </p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://www.instagram.com/labusybee" target="_blank" rel="noopener noreferrer">Follow @labusybee on Instagram</a>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/mosaic-art.jpg" alt="Handcrafted mosaic-framed oval wall mirror and geometric floral ceramic wall plaques" width="1152" height="864" loading="lazy">
+            <figcaption>
+              <span><strong>Finished Mosaic Pieces</strong> &mdash; Mirrors &amp; Wall Plaques</span>
+              <span>Sample Visual</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/workshop-group.jpg" alt="Participants smiling and crafting mosaic art together in a sunlit studio workshop" width="1152" height="864" loading="lazy">
+            <figcaption>
+              <span><strong>Hands-On Workshops</strong> &mdash; Small-Group Sessions</span>
+              <span>Sample Visual</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/custom-mural.jpg" alt="Hand-cut ceramic and glass tesserae arranged into a custom botanical mosaic mural" width="1152" height="864" loading="lazy">
+            <figcaption>
+              <span><strong>Custom Murals</strong> &mdash; Hand-Cut Tesserae &amp; Design</span>
+              <span>Sample Visual</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/hero-studio.jpg" alt="Artist hands placing a glazed cobalt blue ceramic tile into a mosaic panel on a studio table" width="1280" height="720" loading="lazy">
+            <figcaption>
+              <span><strong>Studio Craft</strong> &mdash; Ceramic &amp; Stained-Glass Tile Work</span>
+              <span>Sample Visual</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="section-kicker">About the Studio</span>
+          <h2 style="margin-top:0.45rem; font-size:clamp(1.75rem,3vw,2.35rem);">Where community engagement, arts education &amp; social change meet.</h2>
+          <p style="color:var(--muted); margin:1rem 0;">
+            Based in the heart of Downtown Newark at 800 Broad St, <strong>La Busy Bee Studio</strong> is an independent creative studio founded by visual artist, mosaic muralist, and artist educator <strong>Patricia Reynolds</strong>.
+          </p>
+          <p style="color:var(--muted); margin:0 0 1.4rem;">
+            Whether you are joining a weekend mosaic workshop, bringing your children to explore hands-on art, or collaborating on a custom mosaic mural, the studio offers a welcoming, inclusive space built for Newark's creative community.
+          </p>
+          <a class="btn btn-secondary" href="#contact">Plan a Visit or Inquiry</a>
+        </div>
+        <blockquote class="about-quote" style="margin:0;">
+          <p>&ldquo;Based in the heart of Newark, La Busy Bee Studio is an independent creative studio where community engagement, arts education, and social change meet &mdash; offering dynamic, hands-on workshops in mosaic art, mixed-media collage, and painting.&rdquo;</p>
+          <footer>&mdash; La Busy Bee Studio &bull; 800 Broad St, Newark, NJ</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- VISIT & DIRECT INQUIRY -->
+    <section id="contact" class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Newark Studio &amp; Inquiries</span>
+            <h2>Visit La Busy Bee Studio or Send an Inquiry</h2>
+            <p class="section-intro">
+              Everything a Newark visitor needs in one clear place &mdash; address, directions, direct email, Instagram, and an instant workshop or custom-piece request form.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="info-card">
+            <h3 style="font-size:1.35rem;">Studio Information</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-label">Studio Address</span>
+                <a class="info-value" href="https://maps.google.com/?q=800+Broad+St,+Newark,+NJ+07102" target="_blank" rel="noopener noreferrer">800 Broad St, Newark, NJ 07102</a>
+                <span class="info-sub">Downtown Newark &bull; <a href="https://maps.google.com/?q=800+Broad+St,+Newark,+NJ+07102" target="_blank" rel="noopener noreferrer" style="color:var(--cobalt); font-weight:600;">Get Directions &rarr;</a></span>
+              </li>
+              <li>
+                <span class="info-label">Direct Email</span>
+                <a class="info-value" href="mailto:labusybee.info@gmail.com">labusybee.info@gmail.com</a>
+                <span class="info-sub">For workshop bookings, private groups &amp; custom commissions</span>
+              </li>
+              <li>
+                <span class="info-label">Instagram</span>
+                <a class="info-value" href="https://www.instagram.com/labusybee" target="_blank" rel="noopener noreferrer">@labusybee</a>
+                <span class="info-sub">Latest studio pieces, community workshops &amp; Newark events</span>
+              </li>
+              <li>
+                <span class="info-label">Hours &amp; Visits</span>
+                <span class="info-value">By Scheduled Workshop &amp; Appointment</span>
+                <span class="info-sub">We'll add your regular studio hours here if you'd like them listed.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="form-card">
+            <h3 style="font-size:1.35rem;">Reserve a Workshop or Request a Custom Piece</h3>
+            <p style="margin:0.4rem 0 0; font-size:0.9rem; color:var(--muted);">
+              Interactive preview form &mdash; on your live site, submissions go straight to <strong>labusybee.info@gmail.com</strong> or your booking calendar.
+            </p>
+            <form id="inlineForm" class="form-grid">
+              <div class="field">
+                <label for="f-name">Your Name</label>
+                <input id="f-name" name="name" type="text" placeholder="Maria Rivera" required>
+              </div>
+              <div class="field">
+                <label for="f-email">Email Address</label>
+                <input id="f-email" name="email" type="email" placeholder="you@example.com" required>
+              </div>
+              <div class="field field-full">
+                <label for="f-type">What are you interested in?</label>
+                <select id="f-type" name="type">
+                  <option>Hand-Cut Mosaic Wall Plaque Workshop</option>
+                  <option>Family &amp; Kids Mosaic Craft Session</option>
+                  <option>Mixed-Media Collage &amp; Painting Workshop</option>
+                  <option>Private Group / Party Session</option>
+                  <option>Custom Mosaic Piece or Mural Commission</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <label for="f-notes">Preferred Date, Group Size, or Project Details</label>
+                <textarea id="f-notes" name="notes" placeholder="Tell Patricia how many spots you'd like, or share your idea for a custom mosaic piece..."></textarea>
+              </div>
+              <div class="field field-full" style="display:flex; flex-direction:row; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+                <button class="btn btn-primary" type="submit">Preview Booking Request</button>
+                <a class="btn btn-secondary btn-sm" href="mailto:labusybee.info@gmail.com?subject=Workshop%20or%20Custom%20Mosaic%20Inquiry">Or Email Directly</a>
+              </div>
+            </form>
+            <div id="inlineStatus" class="form-status" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="font-family:'Fraunces',Georgia,serif; font-size:1.15rem; color:#FFFFFF;">La Busy Bee Studio</strong>
+          <div style="color:#C9BDB0; margin-top:0.2rem;">800 Broad St, Newark, NJ 07102 &bull; labusybee.info@gmail.com</div>
+        </div>
+        <div class="footer-links">
+          <a href="#workshops">Workshops</a>
+          <a href="#commissions">Private &amp; Custom</a>
+          <a href="#gallery">Gallery</a>
+          <a href="https://www.instagram.com/labusybee" target="_blank" rel="noopener noreferrer">Instagram @labusybee</a>
+        </div>
+      </div>
+      <div class="footer-note">
+        <span>Free sample homepage preview prepared for Patricia Reynolds by <strong style="color:#F2C879;">The Mochima Studio</strong> (themochimastudio.com).</span>
+        <span>Not indexed by search engines &bull; Ready to customize with your real photos, dates &amp; pricing.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div id="bookingModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" type="button" id="closeModal" aria-label="Close modal">&times;</button>
+      <span class="section-kicker">Direct Studio Request</span>
+      <h3 id="modalTitle" style="font-size:1.45rem; margin-top:0.3rem;">Reserve a Spot</h3>
+      <p style="margin:0.45rem 0 0; font-size:0.9rem; color:var(--muted);">
+        Fill out the quick details below. On your live site, this can connect directly to Stripe/Square checkout or email <strong>labusybee.info@gmail.com</strong>.
+      </p>
+      <form id="modalForm" class="form-grid">
+        <div class="field field-full">
+          <label for="m-topic">Selected Workshop or Inquiry</label>
+          <input id="m-topic" name="topic" type="text" readonly>
+        </div>
+        <div class="field">
+          <label for="m-name">Your Name</label>
+          <input id="m-name" name="name" type="text" placeholder="Your full name" required>
+        </div>
+        <div class="field">
+          <label for="m-email">Email</label>
+          <input id="m-email" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field field-full">
+          <label for="m-guests">Number of Guests / Project Notes</label>
+          <textarea id="m-guests" name="notes" placeholder="e.g., 2 seats for Saturday, or custom 24x36 mosaic mirror in teal &amp; gold"></textarea>
+        </div>
+        <div class="field field-full" style="display:flex; flex-direction:row; flex-wrap:wrap; gap:0.75rem;">
+          <button class="btn btn-primary" type="submit">Send Preview Request</button>
+          <a id="modalMailto" class="btn btn-secondary btn-sm" href="mailto:labusybee.info@gmail.com">Open in Email App</a>
+        </div>
+      </form>
+      <div id="modalStatus" class="form-status" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById("bookingModal");
+    const closeBtn = document.getElementById("closeModal");
+    const modalTopic = document.getElementById("m-topic");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalMailto = document.getElementById("modalMailto");
+    const modalStatus = document.getElementById("modalStatus");
+    const modalForm = document.getElementById("modalForm");
+    const inlineForm = document.getElementById("inlineForm");
+    const inlineStatus = document.getElementById("inlineStatus");
+
+    function openModal(topic) {
+      modalTopic.value = topic;
+      modalTitle.textContent = topic.includes("Custom") ? "Request a Custom Piece" : "Reserve Your Spot";
+      modalMailto.href = "mailto:labusybee.info@gmail.com?subject=" + encodeURIComponent("La Busy Bee Studio: " + topic);
+      modalStatus.classList.remove("show");
+      modalStatus.textContent = "";
+      modal.classList.add("open");
+      document.getElementById("m-name").focus();
+    }
+
+    function closeModal() {
+      modal.classList.remove("open");
+    }
+
+    document.querySelectorAll("[data-open-modal]").forEach((btn) => {
+      btn.addEventListener("click", () => openModal(btn.getAttribute("data-open-modal")));
+    });
+
+    closeBtn.addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+    });
+
+    modalForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("m-name").value.trim();
+      const topic = modalTopic.value;
+      modalStatus.innerHTML =
+        "<strong>Preview confirmation:</strong> Thanks, " +
+        name.replace(/</g, "&lt;") +
+        "! Your request for <em>" +
+        topic.replace(/</g, "&lt;") +
+        "</em> is ready. On the live website, this sends directly to <strong>labusybee.info@gmail.com</strong> (or links straight to online payment).";
+      modalStatus.classList.add("show");
+    });
+
+    inlineForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("f-name").value.trim();
+      const type = document.getElementById("f-type").value;
+      inlineStatus.innerHTML =
+        "<strong>Preview confirmation:</strong> Thanks, " +
+        name.replace(/</g, "&lt;") +
+        "! On your live site, this inquiry for <em>" +
+        type.replace(/</g, "&lt;") +
+        "</em> goes straight to <strong>labusybee.info@gmail.com</strong> so you never miss a booking or custom order.";
+      inlineStatus.classList.add("show");
+    });
+  </script>
+</body>
+</html>
